@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qarshilik Kalkulyatori</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sarlavha -->
+        <div class="header">
+            <h1><i class="fas fa-resistor"></i> Qarshilik Kalkulyatori</h1>
+            <p>Ranglarni tanlang → Qiymatni ko'ring</p>
+        </div>
+
+        <!-- Asosiy kontent -->
+        <div class="content">
+            <!-- Chap tomon -->
+            <div class="left">
+                <div class="resistor-box">
+                    <div class="resistor-title">Tanlangan Qarshilik</div>
+                    <div class="resistor">
+                        <div class="wire"></div>
+                        <div class="resistor-body">
+                            <div class="band" id="band1"></div>
+                            <div class="band" id="band2"></div>
+                            <div class="band" id="band3"></div>
+                            <div class="band" id="band4"></div>
+                            <div class="band" id="band5"></div>
+                            <div class="band" id="band6"></div>
+                        </div>
+                        <div class="wire"></div>
+                    </div>
+                    <div class="band-labels">
+                        <div class="band-label">1</div>
+                        <div class="band-label">2</div>
+                        <div class="band-label">3</div>
+                        <div class="band-label">4</div>
+                        <div class="band-label">5</div>
+                        <div class="band-label">6</div>
+                    </div>
+                </div>
+
+                <div class="results-box">
+                    <div class="results-title">
+                        <i class="fas fa-calculator"></i> Natijalar
+                    </div>
+                    <div class="main-result" id="mainResult">0 Ω</div>
+
+                    <div class="details-grid">
+                        <div class="detail">
+                            <div class="detail-label">Aniqlik</div>
+                            <div class="detail-value" id="tolerance">±5%</div>
+                        </div>
+                        <div class="detail">
+                            <div class="detail-label">Minimal</div>
+                            <div class="detail-value" id="min">0 Ω</div>
+                        </div>
+                        <div class="detail">
+                            <div class="detail-label">Maksimal</div>
+                            <div class="detail-value" id="max">0 Ω</div>
+                        </div>
+                        <div class="detail">
+                            <div class="detail-label">Diapazon</div>
+                            <div class="detail-value" id="range">0-0 Ω</div>
+                        </div>
+                        <div class="detail">
+                            <div class="detail-label">Ko'paytirish</div>
+                            <div class="detail-value" id="multiplier">x100</div>
+                        </div>
+                        <div class="detail">
+                            <div class="detail-label">Harorat</div>
+                            <div class="detail-value" id="temp">100</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- O'ng tomon -->
+            <div class="right">
+                <div class="type-selector">
+                    <div class="type-btn active" data-type="4">4 Rangli</div>
+                    <div class="type-btn" data-type="5">5 Rangli</div>
+                    <div class="type-btn" data-type="6">6 Rangli</div>
+                    <div class="type-btn" data-type="3">3 Rangli</div>
+                </div>
+
+                <div class="bands-section" id="bandsSection"></div>
+
+                <div class="colors-info">
+                    <div class="info-title">
+                        <i class="fas fa-info-circle"></i> Ranglar qisqacha
+                    </div>
+                    <div class="colors-list" id="colorsList"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            Elektron qarshilik rang kodlari kalkulyatori | Barchasi bir ekranda
+        </div>
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
